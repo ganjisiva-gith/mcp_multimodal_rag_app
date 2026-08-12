@@ -1,0 +1,21 @@
+{
+  "name": "mcp-blob-server",
+  "version": "1.0.0",
+  "description": "MCP Server for Azure Blob Storage",
+  "main": "build/server.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/server.js"
+  },
+  "dependencies": {
+    "@azure/storage-blob": "^12.26.0",
+    "@modelcontextprotocol/sdk": "^1.0.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3"
+  }
+}
